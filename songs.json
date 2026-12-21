@@ -39,7 +39,11 @@
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "ivey-wilder-people-pleaser-rest-in-peace",
@@ -55,12 +59,22 @@
     "cover": "images/covers/ivey-wilder-people-pleaser-rest-in-peace-cover.png",
     "audio": "https://www.dropbox.com/scl/fi/lp84m87nvizsdltwgvseg/ivey-wilder-people-pleaser-mp3.mp3?rlkey=i1tg5nl8ury8u2aa3n3tldlkc&raw=1",
     "audioSrc": "https://www.dropbox.com/scl/fi/lp84m87nvizsdltwgvseg/ivey-wilder-people-pleaser-mp3.mp3?rlkey=i1tg5nl8ury8u2aa3n3tldlkc&raw=1",
-    "videos": [],
+    "videos": [
+      {
+        "youtube": "https://youtu.be/mDsZ8pSADSE?si=83mybbna5UGk0VId",
+        "title": "Official Video",
+        "order": 1
+      }
+    ],
     "includeOnRadio": true,
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "ivey-wilder-chaos-comfort",
@@ -145,7 +159,7 @@
     "audioSrc": "https://www.dropbox.com/scl/fi/yn1bx0irycyb147ngey9j/ivey-wilder-burning-bridges-mp3.mp3?rlkey=yc3uian4ji5sc8j3kkmxuce4o&raw=1",
     "videos": [
       {
-        "youtube": "https://youtu.be/eOq1aDyacmc",
+        "youtube": "https://youtu.be/eOq1aDyacmc?si=3wtmHFE4cVvIxfYV",
         "title": "Official Video",
         "order": 1
       }
@@ -154,7 +168,11 @@
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "ivey-wilder-glass-houses",
@@ -284,7 +302,11 @@
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "ivey-wilder-one-more-bad-decision",
@@ -443,6 +465,10 @@
     "includeOnHomepage": true,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   }
 ]
