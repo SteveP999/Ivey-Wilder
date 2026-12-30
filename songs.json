@@ -483,14 +483,18 @@
     "type": "single",
     "isLatest": false,
     "cover": "images/covers/ivey-wilder-clap-on-command-cover.png",
-    "audio": "",
-    "audioSrc": "",
+    "audio": "https://www.dropbox.com/scl/fi/b7798g9db0tprrorugopi/Clap-on-Command-Humanized-Master.mp3?rlkey=c2eef56jzbjqqj0d7hsp5to7x&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/b7798g9db0tprrorugopi/Clap-on-Command-Humanized-Master.mp3?rlkey=c2eef56jzbjqqj0d7hsp5to7x&raw=1",
     "videos": [],
     "includeOnRadio": true,
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "ivey-wilder-second-skin",
