@@ -456,13 +456,13 @@
     "albumOrder": 4,
     "albumCover": "images/covers/ivey-wilder-black-and-white-ALBUM-cover.png",
     "type": "single",
-    "isLatest": true,
+    "isLatest": false,
     "cover": "images/covers/ivey-wilder-if-i-know-me-cover.png",
     "audio": "https://www.dropbox.com/scl/fi/8o4r9wpp6aeinhk5xym60/If-I-Know-Me-Ivey-Wilder-Dark-Heavy-Post-Grunge-Version-A.wav?rlkey=bqk8045vh8dqainntw4ostru3&st=q2jb7cyw&raw=1",
     "audioSrc": "https://www.dropbox.com/scl/fi/8o4r9wpp6aeinhk5xym60/If-I-Know-Me-Ivey-Wilder-Dark-Heavy-Post-Grunge-Version-A.wav?rlkey=bqk8045vh8dqainntw4ostru3&st=q2jb7cyw&raw=1",
     "videos": [],
     "includeOnRadio": false,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
     "streaming": {
@@ -470,5 +470,26 @@
       "apple": "",
       "youtubeMusic": ""
     }
+  },
+  {
+    "id": "ivey-wilder-clap-on-command",
+    "num": "01",
+    "title": "Clap on Command",
+    "artist": "Ivey Wilder",
+    "album": "Without Apology",
+    "trackNumber": 1,
+    "albumOrder": 1,
+    "albumCover": "images/covers/ivey-wilder-without-apology-ALBUM-cover.png",
+    "type": "single",
+    "isLatest": true,
+    "cover": "images/covers/ivey-wilder-clap-on-command-cover.png",
+    "audio": "",
+    "audioSrc": "",
+    "videos": [],
+    "includeOnRadio": true,
+    "includeOnHomepage": true,
+    "explicit": false,
+    "tags": [],
+    "streaming": {}
   }
 ]
